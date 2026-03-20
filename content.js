@@ -11,7 +11,7 @@ if(document.getElementById('__ec991__'))return;
 const OC  = '0991';
 const OID = '0991';
 const API = 'https://gestao-ativos-api.magazineluiza.com.br';
-const APPS_URL = 'https://script.google.com/macros/s/AKfycbxhXM_SZyYON_Ue2xh0PMD_nqiywwS_zIqKAdGP0rHGe9nENgeKP1lKOJdQHeSPTSsuxw/exec';
+const APPS_URL = 'https://script.google.com/macros/s/AKfycbwvLpN4Fm2ht0JwiA3ZoScfA50zDORyuL_mPZXf9AeTJbnVIWZ69cn72SSdPGc28Arx/exec';
 
 // ═══ TOKEN ═════════════════════════════════════════════════════
 let _tok=null, _tokExp=null, _userName=null;
